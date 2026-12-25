@@ -8,8 +8,8 @@ class EmployeeManager:
 		return mysql.connector.connect(
 				host="localhost",
 				database="employee_db",
-				user="postgres",
-				password="your_password"
+				user="TestUser1",
+				password="1234567"
 		)
 
 	def create_table(self):
